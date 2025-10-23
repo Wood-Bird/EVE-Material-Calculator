@@ -1,0 +1,35 @@
+生产线类型,产物1名称,产物1数量,产物2名称,产物2数量,产物3名称,产物3数量,材料1名称,材料1数量,材料2名称,材料2数量,材料3名称,材料3数量,单位生产时间(秒)
+打印机L,Eu-90 fuel,600,,,,,Eu-40 fuel,600,Catalytic Dust,60,,,35
+打印机L,Packaged Carbon Weave,1,,,,,Batched Carbon Weave,10,,,,,37
+打印机L,Packaged ReinforcedAlloys,1,,,,,Batched Reinforced Alloys,10,,,,,32
+打印机L,Packaged ThermalComposites,1,,,,,Batched ThermalComposites,10,,,,,32
+打印机L,Packaged Printed Circuits,1,,,,,Batched Printed Circuits,10,,,,,24
+打印机L,Equilibrium Program Frame,1,,,,,Still Knot,1,Echo Chamber,1,Cell Weave,1347,126
+打印机L,Coilgun Ammo 1(M),100,,,,,Reinforced Alloys,7,,,,,13
+打印机L,Rapid Plasma Ammo 1(M),100,,,,,Reinforced Alloys,4,Sulfides,800,,,13
+打印机L,Howitzer Ammo 1(M),1,,,,,Reinforced Alloys,6,Sulfides,400,,,13
+打印机L,EM Disintegrator Charge(M),1,,,,,Heavy Metals,6,Precious Metals,20,,,3
+打印机M,SOF-80 FUEL,600,,,,,Catalytic Dust,44,S0F-40 Fuel,600,,,35
+打印机M,BATCHED CARBONWEAVE,1,,,,,Carbon Weave,10,,,,,8
+打印机M,BATCHEDREINFORCED ALLOYS,1,,,,,Reinforced Alloys,10,,,,,7
+打印机M,BATCHEO THERMALCOMPOSITES,1,,,,,Thermal Composites,10,,,,,7
+打印机M,BATCHED PRINTEDCIRCUITS,1,,,,,Printed Circuits,10,,,,,5
+打印机M,ECHO CHAMBER,1,,,,,Heavy Metals,120,Sulfides,45,Feldspar,105,14
+打印机M,STILL KNOT,1,,,,,salt,5,Feral Echo,5,,,11
+打印机M,APOCALYPSEPROTOCOL FRAME,1,,,,,STILL KNOT,1,ECHO CHAMBER,1,Shilajit,128,46
+打印机M,BASTION PROGRAM FRAME,1,,,,,STILL KNOT,1,ECHO CHAMBER,1,Shilajit,38,31
+打印机M,ARCHANGEL PROTOCOL FRAME,1,,,,,STILL KNOT,1,ECHO CHAMBER,1,Shilajit,38,31
+打印机M,EXTERMINATA PROTOCOL FRAME,1,,,,,STILL KNOT,1,ECHO CHAMBER,1,Shilajit,38,31
+打印机M,AC GYROJET AMMO 2[S],100,,,,,Heavy Metals,230,,,,,5
+打印机M,AC GYROJET AMMO 3[S],100,,,,,Heavy Metals,230,,,,,5
+打印机M,RAPID PLASMA AMMO2〔s],100,,,,,Precious Metals,400,Sulfides,400,,,5
+打印机M,EM Nanite Sequencer,1,,,,,Printed Circuits,1,Carbon Weave,1,,,248
+打印机M,Thermal Nanite Sequencer,1,,,,,Printed Circuits,1,Thermal Composites,1,,,222
+打印机M,Kinetic Nanite Sequencer,1,,,,,Printed Circuits,1,Thermal Composites,1,,,222
+打印机M,Explosive NaniteSequencer,1,,,,,Printed Circuits,1,Thermal Composites,1,,,222
+打印机M,EM Disintegrator Charge(s),100,,,,,Heavy Metals,3,Precious Metals,10,,,1
+打印机M,Gravionite Mining Lens,1,,,,,Silicates,50,Gravionite,1,,,5
+打印机M,Eclipsite Mining Lens,1,,,,,Silicates,50,Eclipsite,1,,,5
+打印机M,EM Disintegrator Charge(M),100,,,,,Heavy Metals,20,Precious Metals,60,,,1
+打印机C,A,1,,,,,B,12,C,50,,,20
+打印机C,X,1,碎屑,9,,,A,10,,,,,60
